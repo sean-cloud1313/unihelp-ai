@@ -4,7 +4,7 @@ An interactive Human-Computer Interaction (HCI) web prototype designed for the *
 
 ## Team Information
 * **Course / Requirement:** Human-Computer Interaction (HCI) — Semi-Final Project
-* **Group Number:** `[Enter Group Number]`
+* **Group Number 16**
 * **Members:**
   * **Sean Paul N. Luzana** — UI/UX Design & Frontend Development
   * **Kimberly Mae Roxas** — User Flow & Content
