@@ -6,9 +6,9 @@
 * **Course / Requirement:** Human-Computer Interaction (HCI) — Semi-Final Project Deliverable
 * **Group Number:** Group 16
 * **Group Members:**
-  * **Member 1 (UI/UX Design & Frontend Development):** Sean Paul Luzana
-  * **Member 2 (User Flow & Content):** Kimberly Mae Roxas
-  * **Member 3 (Testing & Documentation):** John Christian Rivero
+  * **Sean Paul Luzana(UI/UX Design & Frontend Development)**
+  * **Kimberly Mae Roxas (User Flow & Content)**
+  * **John Christian Rivero (Testing & Documentation)**
 * **Tech Stack:** React 19, TypeScript (`.tsx`), Vite, Tailwind CSS v4, Lucide Icons, Browser `localStorage` State Sync
 
 ---

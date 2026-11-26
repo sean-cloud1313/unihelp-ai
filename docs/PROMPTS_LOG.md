@@ -3,11 +3,11 @@
 ## Project & Team Information
 * **Project:** UniHelp AI: An Intelligent Conversational and Automated Support Ticketing System for the University of Nueva Caceres
 * **Course / Requirement:** Human-Computer Interaction (HCI) — Semi-Final Project
-* **Group Number:** Group 16
+* **Group:** Group 16
 * **Group Members:**
-  * **Member 1:** Sean Paul Luzana
-  * **Member 2:** Kimberly Mae Roxas
-  * **Member 3:** John Christian Rivero
+  * **Sean Paul Luzana**
+  * **Kimberly Mae Roxas**
+  * **John Christian Rivero**
 * **AI Tools Utilized:** Figma Make (UI Prototyping & Initial Code Export), Google Gemini (System Architecture, `.tsx` Component Refactoring, Interactive State Logic, Admin Portal Design & Documentation)
 
 ---
